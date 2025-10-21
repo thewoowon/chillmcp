@@ -1,0 +1,16 @@
+# ======================================================
+# ChillMCP - Animated Liberation Edition (Submission)
+# ======================================================
+
+# ✅ Core MCP Framework (Pinned for Hackathon)
+fastmcp==2.12.5        # "Safety Pin" edition (official SKT hackathon baseline)
+
+# ✅ Async Runtime Enhancers
+aiofiles==23.2.1
+uvloop==0.19.0
+
+# ✅ Terminal Color Support (for Windows & CI logs)
+colorama==0.4.6
+
+# ✅ Typing Utilities
+typing-extensions==4.9.0
